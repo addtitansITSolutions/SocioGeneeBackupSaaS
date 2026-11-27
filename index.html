@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Database Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button id="menu" aria-label="Menu">☰</button>
+<aside id="side"><div class="brand">📊 Data Dashboard<small id="meta"></small></div><nav id="nav"></nav>
+  <button id="theme" class="ghost">Toggle theme</button></aside>
+<main id="main"><p class="muted">Loading…</p></main>
+<div id="drawer" hidden><div class="scrim"></div><section><header><h3 id="dtitle"></h3><button id="dclose" class="ghost">✕</button></header><div id="dbody"></div></section></div>
+<script src="js/data-loader.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

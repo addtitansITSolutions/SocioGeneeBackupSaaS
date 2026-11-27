@@ -1,0 +1,1380 @@
+{
+ "generated": "2026-11-27 07:26 UTC",
+ "source": "inf_db_backup.sql",
+ "masked": false,
+ "stats": {
+  "kpis": [
+   [
+    "Influencers",
+    6125
+   ],
+   [
+    "Social accounts",
+    17865
+   ],
+   [
+    "Total reach",
+    2377315186
+   ],
+   [
+    "Brands",
+    22
+   ],
+   [
+    "Campaigns",
+    14
+   ],
+   [
+    "Campaign budget ₹",
+    459100
+   ],
+   [
+    "Bids",
+    6
+   ],
+   [
+    "Paid out ₹",
+    3000
+   ]
+  ],
+  "signups": [
+   {
+    "label": "2023-04",
+    "value": 30
+   },
+   {
+    "label": "2023-05",
+    "value": 5941
+   },
+   {
+    "label": "2023-08",
+    "value": 1
+   },
+   {
+    "label": "2023-10",
+    "value": 1
+   },
+   {
+    "label": "2023-12",
+    "value": 95
+   },
+   {
+    "label": "2024-03",
+    "value": 2
+   },
+   {
+    "label": "2024-04",
+    "value": 3
+   },
+   {
+    "label": "2024-05",
+    "value": 2
+   },
+   {
+    "label": "2024-07",
+    "value": 49
+   },
+   {
+    "label": "2024-10",
+    "value": 1
+   }
+  ],
+  "gender": [
+   {
+    "label": "Female",
+    "value": 4431
+   },
+   {
+    "label": "Male",
+    "value": 1693
+   },
+   {
+    "label": "Other",
+    "value": 1
+   }
+  ],
+  "platforms": [
+   {
+    "label": "instagram",
+    "value": 5885,
+    "extra": 827431986
+   },
+   {
+    "label": "youtube",
+    "value": 5504,
+    "extra": 1393246815
+   },
+   {
+    "label": "facebook",
+    "value": 2205,
+    "extra": 143041464
+   },
+   {
+    "label": "moj",
+    "value": 1696,
+    "extra": 0
+   },
+   {
+    "label": "twitter",
+    "value": 1234,
+    "extra": 12963523
+   },
+   {
+    "label": "josh",
+    "value": 762,
+    "extra": 0
+   },
+   {
+    "label": "linkedin",
+    "value": 360,
+    "extra": 29554
+   },
+   {
+    "label": "telegram",
+    "value": 105,
+    "extra": 0
+   },
+   {
+    "label": "chingari",
+    "value": 96,
+    "extra": 0
+   },
+   {
+    "label": "amazon",
+    "value": 13,
+    "extra": 575389
+   }
+  ],
+  "categories": [
+   {
+    "label": "fashion",
+    "value": 3244
+   },
+   {
+    "label": "lifestyle",
+    "value": 2940
+   },
+   {
+    "label": "beauty",
+    "value": 2091
+   },
+   {
+    "label": "contentcreator",
+    "value": 765
+   },
+   {
+    "label": "travel",
+    "value": 497
+   },
+   {
+    "label": "digitalcreator",
+    "value": 484
+   },
+   {
+    "label": "skincare",
+    "value": 460
+   },
+   {
+    "label": "fitness",
+    "value": 416
+   },
+   {
+    "label": "youtuber",
+    "value": 415
+   },
+   {
+    "label": "collaboration",
+    "value": 411
+   }
+  ],
+  "states": [
+   {
+    "label": "Delhi",
+    "value": 3186
+   },
+   {
+    "label": "Mumbai",
+    "value": 442
+   },
+   {
+    "label": "Kolkata",
+    "value": 182
+   },
+   {
+    "label": "Maharashtra",
+    "value": 181
+   },
+   {
+    "label": "Newdelhi",
+    "value": 148
+   },
+   {
+    "label": "Uttarpradesh",
+    "value": 144
+   },
+   {
+    "label": "Andhra Pradesh",
+    "value": 135
+   },
+   {
+    "label": "Banglore",
+    "value": 126
+   },
+   {
+    "label": "Westbengal",
+    "value": 101
+   },
+   {
+    "label": "Gujrat",
+    "value": 85
+   }
+  ],
+  "tiers": [
+   {
+    "label": "Micro (10k–100k)",
+    "value": 2493
+   },
+   {
+    "label": "Macro (100k–1M)",
+    "value": 2159
+   },
+   {
+    "label": "Nano (<10k)",
+    "value": 1014
+   },
+   {
+    "label": "Mega (1M+)",
+    "value": 459
+   }
+  ],
+  "campaign_status": [
+   {
+    "label": "active",
+    "value": 5
+   },
+   {
+    "label": "approve",
+    "value": 4
+   },
+   {
+    "label": "complete",
+    "value": 3
+   },
+   {
+    "label": "reject",
+    "value": 2
+   }
+  ],
+  "bid_status": [
+   {
+    "label": "complete",
+    "value": 3
+   },
+   {
+    "label": "pending",
+    "value": 2
+   },
+   {
+    "label": "active",
+    "value": 1
+   }
+  ]
+ },
+ "groups": [
+  {
+   "label": "People",
+   "collections": [
+    "influencers",
+    "social_accounts",
+    "brands",
+    "team",
+    "kyc_and_banks"
+   ]
+  },
+  {
+   "label": "Campaigns & money",
+   "collections": [
+    "campaigns",
+    "deliverables",
+    "bids",
+    "payments",
+    "content_submissions",
+    "assignments"
+   ]
+  },
+  {
+   "label": "Reference",
+   "collections": [
+    "categories",
+    "locations",
+    "pincodes",
+    "lookups"
+   ]
+  },
+  {
+   "label": "Website & system",
+   "collections": [
+    "website_content",
+    "activity_log",
+    "contact_messages",
+    "signup_log"
+   ]
+  }
+ ],
+ "collections": {
+  "influencers": {
+   "label": "Influencers",
+   "group": "People",
+   "description": "Creators registered on the platform, with location, categories and reach.",
+   "primary": "name",
+   "count": 6125,
+   "file": "data/collections/influencers.json",
+   "filters": [
+    "state",
+    "gender",
+    "platforms"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "email",
+     "label": "Email",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "state",
+     "label": "State",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "categories",
+     "label": "Categories",
+     "type": "list",
+     "core": true
+    },
+    {
+     "key": "platforms",
+     "label": "Platforms",
+     "type": "list",
+     "core": false
+    },
+    {
+     "key": "total_followers",
+     "label": "Followers",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "gender",
+     "label": "Gender",
+     "type": "badge",
+     "core": false
+    },
+    {
+     "key": "accounts",
+     "label": "Accounts",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "base_charge",
+     "label": "Base charge (₹)",
+     "type": "money",
+     "core": false
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge",
+     "core": false
+    },
+    {
+     "key": "created_at",
+     "label": "Joined",
+     "type": "date",
+     "core": false
+    }
+   ]
+  },
+  "social_accounts": {
+   "label": "Social accounts",
+   "group": "People",
+   "description": "Every social profile linked to an influencer, with followers and price per post/reel/story.",
+   "primary": "influencer",
+   "count": 17865,
+   "file": "data/collections/social_accounts.json",
+   "filters": [
+    "platform"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "influencer",
+     "label": "Influencer",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "platform",
+     "label": "Platform",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "followers",
+     "label": "Followers",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "cost_post",
+     "label": "Post (₹)",
+     "type": "money",
+     "core": false
+    },
+    {
+     "key": "cost_reel",
+     "label": "Reel (₹)",
+     "type": "money",
+     "core": false
+    },
+    {
+     "key": "cost_story",
+     "label": "Story (₹)",
+     "type": "money",
+     "core": false
+    },
+    {
+     "key": "link",
+     "label": "Profile",
+     "type": "url",
+     "core": true
+    },
+    {
+     "key": "created_at",
+     "label": "Added",
+     "type": "date",
+     "core": false
+    }
+   ]
+  },
+  "brands": {
+   "label": "Brands",
+   "group": "People",
+   "description": "Companies that create campaigns.",
+   "primary": "name",
+   "count": 22,
+   "file": "data/collections/brands.json",
+   "filters": [
+    "state",
+    "status"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "name",
+     "label": "Brand",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "contact",
+     "label": "Contact person",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "org_type",
+     "label": "Type",
+     "type": "text",
+     "core": false
+    },
+    {
+     "key": "state",
+     "label": "State",
+     "type": "text",
+     "core": false
+    },
+    {
+     "key": "campaigns",
+     "label": "Campaigns",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "website",
+     "label": "Website",
+     "type": "url",
+     "core": false
+    },
+    {
+     "key": "email",
+     "label": "Email",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge",
+     "core": false
+    },
+    {
+     "key": "created_at",
+     "label": "Joined",
+     "type": "date",
+     "core": false
+    }
+   ]
+  },
+  "team": {
+   "label": "Admin team",
+   "group": "People",
+   "description": "Admin and staff accounts with their roles (passwords removed).",
+   "primary": "name",
+   "count": 4,
+   "file": "data/collections/team.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "permissions",
+     "label": "Permissions",
+     "type": "list",
+     "core": true
+    },
+    {
+     "key": "email",
+     "label": "Email",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "created_at",
+     "label": "Created",
+     "type": "date",
+     "core": true
+    }
+   ]
+  },
+  "kyc_and_banks": {
+   "label": "KYC & banks",
+   "group": "People",
+   "description": "Which influencers provided PAN / Aadhaar / bank details. Numbers are never exported.",
+   "primary": "influencer",
+   "count": 24,
+   "file": "data/collections/kyc_and_banks.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "influencer",
+     "label": "Influencer",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "pan_provided",
+     "label": "PAN",
+     "type": "bool",
+     "core": true
+    },
+    {
+     "key": "aadhaar_provided",
+     "label": "Aadhaar",
+     "type": "bool",
+     "core": true
+    },
+    {
+     "key": "bank_name",
+     "label": "Bank",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "ifsc",
+     "label": "IFSC",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "account_last4",
+     "label": "Acct ending",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "created_at",
+     "label": "Created",
+     "type": "date",
+     "core": true
+    }
+   ]
+  },
+  "campaigns": {
+   "label": "Campaigns",
+   "group": "Campaigns & money",
+   "description": "Brand campaigns with budget, goal, audience and status.",
+   "primary": "title",
+   "count": 14,
+   "file": "data/collections/campaigns.json",
+   "filters": [
+    "status",
+    "category"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "title",
+     "label": "Title",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "category",
+     "label": "Category",
+     "type": "text",
+     "core": false
+    },
+    {
+     "key": "goal",
+     "label": "Goal",
+     "type": "text",
+     "core": false
+    },
+    {
+     "key": "start",
+     "label": "Start",
+     "type": "date",
+     "core": true
+    },
+    {
+     "key": "end",
+     "label": "End",
+     "type": "date",
+     "core": true
+    },
+    {
+     "key": "influencers_needed",
+     "label": "Influencers",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "budget",
+     "label": "Budget (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "per_influencer",
+     "label": "Per influencer (₹)",
+     "type": "money",
+     "core": false
+    },
+    {
+     "key": "payout_type",
+     "label": "Payout",
+     "type": "badge",
+     "core": false
+    }
+   ]
+  },
+  "deliverables": {
+   "label": "Deliverables",
+   "group": "Campaigns & money",
+   "description": "Platform deliverable packages used by campaigns.",
+   "primary": "platform",
+   "count": 16,
+   "file": "data/collections/deliverables.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "platform",
+     "label": "Platform",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "deliverables",
+     "label": "Deliverables",
+     "type": "list",
+     "core": true
+    },
+    {
+     "key": "influencers",
+     "label": "Influencers",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "duration_days",
+     "label": "Days",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "min_reach",
+     "label": "Min reach",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "money",
+     "core": true
+    }
+   ]
+  },
+  "bids": {
+   "label": "Bids",
+   "group": "Campaigns & money",
+   "description": "Influencer bids on campaigns and how much has been paid.",
+   "primary": "influencer",
+   "count": 6,
+   "file": "data/collections/bids.json",
+   "filters": [
+    "status"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": false
+    },
+    {
+     "key": "influencer",
+     "label": "Influencer",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "campaign",
+     "label": "Campaign",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "amount",
+     "label": "Bid (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "paid",
+     "label": "Paid (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "platforms",
+     "label": "Platforms",
+     "type": "list",
+     "core": false
+    },
+    {
+     "key": "selected_by_admin",
+     "label": "Selected",
+     "type": "bool",
+     "core": false
+    },
+    {
+     "key": "created_at",
+     "label": "Created",
+     "type": "date",
+     "core": false
+    }
+   ]
+  },
+  "payments": {
+   "label": "Payments",
+   "group": "Campaigns & money",
+   "description": "Payment ledger entries (both ledger tables merged).",
+   "primary": "influencer",
+   "count": 6,
+   "file": "data/collections/payments.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "influencer",
+     "label": "Influencer",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "campaign",
+     "label": "Campaign",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "credited",
+     "label": "Paid (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "pending",
+     "label": "Pending (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "method",
+     "label": "Method",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "utr",
+     "label": "UTR",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "bank",
+     "label": "Bank",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "type": "date",
+     "core": true
+    }
+   ]
+  },
+  "content_submissions": {
+   "label": "Content submissions",
+   "group": "Campaigns & money",
+   "description": "Content/document phases: submission, approval and brand review.",
+   "primary": "campaign",
+   "count": 16,
+   "file": "data/collections/content_submissions.json",
+   "filters": [
+    "stage",
+    "status"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "stage",
+     "label": "Stage",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "campaign",
+     "label": "Campaign",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "influencer",
+     "label": "Influencer",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "link",
+     "label": "Link",
+     "type": "url",
+     "core": true
+    },
+    {
+     "key": "created_at",
+     "label": "Created",
+     "type": "date",
+     "core": true
+    }
+   ]
+  },
+  "assignments": {
+   "label": "Assignments",
+   "group": "Campaigns & money",
+   "description": "Campaign assignments to brands and influencers.",
+   "primary": "campaign",
+   "count": 7,
+   "file": "data/collections/assignments.json",
+   "filters": [
+    "type"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "type",
+     "label": "Type",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "campaign",
+     "label": "Campaign",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "influencer",
+     "label": "Influencer",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "amount",
+     "label": "Amount (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "margin",
+     "label": "Margin (₹)",
+     "type": "money",
+     "core": true
+    },
+    {
+     "key": "status",
+     "label": "Status",
+     "type": "badge",
+     "core": true
+    }
+   ]
+  },
+  "categories": {
+   "label": "Categories",
+   "group": "Reference",
+   "description": "Influencer/campaign categories and how many influencers use each.",
+   "primary": "name",
+   "count": 22,
+   "file": "data/collections/categories.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "name",
+     "label": "Category",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "influencers",
+     "label": "Influencers",
+     "type": "num",
+     "core": true
+    }
+   ]
+  },
+  "locations": {
+   "label": "States & cities",
+   "group": "Reference",
+   "description": "Indian states and cities.",
+   "primary": "name",
+   "count": 768,
+   "file": "data/collections/locations.json",
+   "filters": [
+    "type"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "type",
+     "label": "Type",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "parent",
+     "label": "State",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "cities",
+     "label": "Cities",
+     "type": "num",
+     "core": true
+    }
+   ]
+  },
+  "pincodes": {
+   "label": "Pincodes",
+   "group": "Reference",
+   "description": "Post-office pincode directory.",
+   "primary": "pincode",
+   "count": 4001,
+   "file": "data/collections/pincodes.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "pincode",
+     "label": "Pincode",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "office",
+     "label": "Post office",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "taluk",
+     "label": "Taluk",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "district",
+     "label": "District",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "state",
+     "label": "State",
+     "type": "text",
+     "core": true
+    }
+   ]
+  },
+  "lookups": {
+   "label": "Dropdown options",
+   "group": "Reference",
+   "description": "All option lists used in forms (goals, strategies, tiers, roles …).",
+   "primary": "value",
+   "count": 74,
+   "file": "data/collections/lookups.json",
+   "filters": [
+    "list"
+   ],
+   "columns": [
+    {
+     "key": "list",
+     "label": "List",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "value",
+     "label": "Value",
+     "type": "text",
+     "core": true
+    }
+   ]
+  },
+  "website_content": {
+   "label": "Website content",
+   "group": "Website & system",
+   "description": "CMS blocks for every public page (hero, services, FAQ, footer …). Click a row to see all text.",
+   "primary": "headline",
+   "count": 77,
+   "file": "data/collections/website_content.json",
+   "filters": [
+    "page"
+   ],
+   "columns": [
+    {
+     "key": "page",
+     "label": "Page",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "section",
+     "label": "Section",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "headline",
+     "label": "Headline",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "updated_at",
+     "label": "Updated",
+     "type": "date",
+     "core": true
+    }
+   ]
+  },
+  "activity_log": {
+   "label": "Admin activity",
+   "group": "Website & system",
+   "description": "Audit trail of everything admins added, changed or deleted.",
+   "primary": "object",
+   "count": 1198,
+   "file": "data/collections/activity_log.json",
+   "filters": [
+    "action",
+    "model"
+   ],
+   "columns": [
+    {
+     "key": "time",
+     "label": "Time",
+     "type": "date",
+     "core": true
+    },
+    {
+     "key": "user",
+     "label": "User",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "action",
+     "label": "Action",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "model",
+     "label": "Record type",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "object",
+     "label": "Record",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "change",
+     "label": "Change",
+     "type": "text",
+     "core": false
+    }
+   ]
+  },
+  "contact_messages": {
+   "label": "Contact messages",
+   "group": "Website & system",
+   "description": "Messages sent through the website contact form.",
+   "primary": "subject",
+   "count": 4,
+   "file": "data/collections/contact_messages.json",
+   "filters": [],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "email",
+     "label": "Email",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "subject",
+     "label": "Subject",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "message",
+     "label": "Message",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "created_at",
+     "label": "Received",
+     "type": "date",
+     "core": true
+    }
+   ]
+  },
+  "signup_log": {
+   "label": "Signup log",
+   "group": "Website & system",
+   "description": "Phone registrations (OTP codes removed).",
+   "primary": "type",
+   "count": 6395,
+   "file": "data/collections/signup_log.json",
+   "filters": [
+    "type"
+   ],
+   "columns": [
+    {
+     "key": "id",
+     "label": "ID",
+     "type": "num",
+     "core": true
+    },
+    {
+     "key": "type",
+     "label": "Type",
+     "type": "badge",
+     "core": true
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "type": "text",
+     "core": true
+    },
+    {
+     "key": "created_at",
+     "label": "Date",
+     "type": "date",
+     "core": true
+    }
+   ]
+  }
+ },
+ "excluded": {
+  "django_session / user_auths password / OTP columns / request_payload": "secrets – removed for safety",
+  "django_migrations, auth_permission, django_content_type, auth_group*": "framework internals, no business data",
+  "KYC/bank number columns": "only \"provided yes/no\" and last 4 digits kept"
+ }
+}
